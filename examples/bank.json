@@ -1,0 +1,1 @@
+{"version":1,"questions":[{"id":"demo-1","stem":"Which shape is shown in the diagram?","options":[{"id":"A","text":"Circle"},{"id":"B","text":"Triangle"}],"answer":"A","figure_required":true,"figures":[{"file":"circle.svg","look_for":"A closed outline with no corners."}],"source":"Original geometry example"}]}
