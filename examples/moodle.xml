@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz><question type="multichoice"><name><text>Circle example</text></name><idnumber>geometry-1</idnumber>
+<questiontext format="html"><text><![CDATA[<p>What is this shape?</p><img src="@@PLUGINFILE@@/circle.svg" alt="Shape diagram">]]></text>
+<file name="circle.svg" path="/" encoding="base64">PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik91dGxpbmUgb2YgYSBjaXJjbGUiPjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjM1IiBmaWxsPSJub25lIiBzdHJva2U9IiMxODMyNGQiIHN0cm9rZS13aWR0aD0iNCIvPjwvc3ZnPgo=</file></questiontext>
+<single>true</single><answer fraction="100"><text>Circle</text></answer><answer fraction="0"><text>Triangle</text></answer></question></quiz>
